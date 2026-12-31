@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Matt Do — Houston-based full-stack developer building web platforms and AI tools for education, accessibility and care.">
+  <title>Matt Do — Full-Stack Developer & AI Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff521b'/%3E%3Cpath fill='black' d='M4 25V7h6l6 9 6-9h6v18h-6V16l-6 8-6-8v9Z'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a href="#home" class="logo" aria-label="Matt Do home">
+        <svg viewBox="0 0 70 34" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 32 8 2h9l5 15L34 2h9l-8 30h-9l4-15-11 13-5-13-4 15ZM47 2h10c20 0 14 30-5 30H39zm7 8-4 14h3c8 0 11-14 3-14Z"/></svg>
+      </a>
+      <nav id="nav"><a href="#home" class="active">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+      <a class="talk" href="#contact">Let’s talk <i data-lucide="arrow-up-right"></i></a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><i data-lucide="menu"></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="wrap">
+      <div class="intro">
+        <div class="label availability"><span></span>Open to opportunities</div>
+        <h1>Matt Do<span>.</span></h1>
+        <div class="role">Full-Stack Developer <span>&</span> AI Engineer<span class="caret"></span></div>
+        <p>I build full-stack applications and AI tools that help people learn, communicate, and care for each other.</p>
+        <div class="actions">
+          <a class="btn orange" href="#projects">View projects <i data-lucide="arrow-down"></i></a>
+          <a class="btn" href="/Matt_Do_Resume.pdf" download>Résumé <i data-lucide="download"></i></a>
+        </div>
+        <div class="social">
+          <a aria-label="GitHub" href="https://github.com/MattTamDo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.38c.6.1.82-.26.82-.58v-2.25c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.1-.78.41-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.94 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.55 11.55 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17a4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.63-5.49 5.93.43.37.82 1.1.82 2.22v3.32c0 .32.21.69.83.58A12 12 0 0 0 12 .5Z"/></svg></a>
+          <a aria-label="LinkedIn" href="https://www.linkedin.com/in/matt--do"><svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm2 8h3v11H5zm1.5-5.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10 9v11h3.2v-5.6c0-3.1 3.7-3.3 3.7 0V20H20v-6.6c0-5.3-5-5.3-6.8-3V9Z"/></svg></a>
+          <a aria-label="Devpost" href="https://devpost.com/MattDo"><svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M0 12 6 1.6h12L24 12l-6 10.4H6ZM8 6v12h4c8 0 8-12 0-12zm2.5 2.5H12c4.6 0 4.6 7 0 7h-1.5Z"/></svg></a>
+          <a aria-label="Email Matt" href="mailto:matt.tamdo@gmail.com"><i data-lucide="mail"></i></a>
+        </div>
+      </div>
+      <figure>
+        <div class="art">
+          <canvas aria-label="Interactive particle sculpture. Drag to rotate."></canvas>
+          <b></b><b></b><b></b><b></b>
+        </div>
+        <figcaption>
+          <span class="label" aria-live="polite" id="figure-name">Fig. 01 — Torus knot</span>
+          <div class="controls">
+            <button aria-label="Previous shape" id="prev"><i data-lucide="arrow-left"></i></button>
+            <button aria-label="Pause animation" id="motion"><i data-lucide="pause"></i></button>
+            <button aria-label="Next shape" id="next"><i data-lucide="arrow-right"></i></button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+    <div class="wrap baseline label"><span><i data-lucide="map-pin"></i>Houston, TX <time></time></span><a href="#projects">Scroll to explore <i data-lucide="arrow-down"></i></a></div>
+    <section id="projects" class="wrap block">
+      <div class="label index">01 / Projects</div>
+      <h2>Selected work<span>.</span></h2>
+      <div id="cards"></div>
+      <a class="btn" href="https://devpost.com/MattDo">All projects on Devpost <i data-lucide="arrow-up-right"></i></a>
+    </section>
+    <section id="experience" class="wrap block">
+      <div class="label index">02 / Experience</div>
+      <h2>Experience<span>.</span></h2>
+      <div id="jobs"></div>
+    </section>
+    <section id="about" class="wrap block">
+      <div class="label index">03 / About</div>
+      <h2>About me<span>.</span></h2>
+      <div class="columns">
+        <div>
+          <p>I’m Matt, a computer science student at the University of Houston. I started tutoring Python and C++ in 2024. Now I build software for the people on both sides of a tutoring session.</p>
+          <p>Outside of work, I compete in programming contests and hackathons. I’ve been a finalist at the ICPC South Central USA Regional and the Amazon Developer Hackathon, and won at Rice and HackSMU VII.</p>
+          <strong>BS in Computer Science · GPA 3.95/4.0</strong>
+          <p>University of Houston · Expected December 2027</p>
+        </div>
+        <div>
+          <strong>Frontend</strong><p>React, Next.js, TypeScript, JavaScript, Tailwind CSS</p>
+          <strong>Backend & data</strong><p>Python, FastAPI, Go, Node.js, C#, PostgreSQL, Firestore</p>
+          <strong>AI & infrastructure</strong><p>Gemini API, Google ADK, Google Cloud, AWS, Docker, GitHub Actions, Playwright</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact"><div class="wrap block">
+    <div class="label index">04 / Contact</div>
+    <h2>Let’s talk<span>.</span></h2>
+    <a href="mailto:matt.tamdo@gmail.com">matt.tamdo@gmail.com <i data-lucide="arrow-up-right"></i></a>
+    <div class="baseline label"><span>© Matt Do</span><a href="#home">Back to top ↑</a></div>
+  </div></footer>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
